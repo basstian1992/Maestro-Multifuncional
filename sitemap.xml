@@ -60,7 +60,7 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- Guías Técnicas para SEO -->
+  <!-- Guías para Maestros (SEO Experto) -->
   <url>
     <loc>https://maestrofuncional.cl/guias/como-elegir-el-porton-ideal-corredera-o-batiente.html</loc>
     <lastmod>2026-11-27</lastmod>
@@ -93,6 +93,24 @@
   </url>
   <url>
     <loc>https://maestrofuncional.cl/guias/repisas-y-estantes-industriales-capacidad-de-carga-y-materiales.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://maestrofuncional.cl/guias/como-instalar-y-calzar-puertas-de-seguridad-y-cerraduras.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://maestrofuncional.cl/guias/guia-gasfiteria-basica-reparacion-de-griferia-y-fugas-de-agua.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://maestrofuncional.cl/guias/como-construir-cobertizos-y-pergolas-de-fierro-y-madera.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>

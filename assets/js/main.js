@@ -1,10 +1,36 @@
 /**
  * MAESTRO FUNCIONAL - IVÁN ALARCÓN ATENAS
  * maestrofuncional.cl - Script Principal e Interacciones
+ * Soporte Modo Claro (Predeterminado) & Modo Oscuro
  */
 
+// 1. Control de Tema (Modo Claro predeterminado con opción de Modo Oscuro)
+(function initTheme() {
+  const savedTheme = localStorage.getItem('maestro_theme') || 'light';
+  if (savedTheme === 'dark') {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  } else {
+    document.documentElement.removeAttribute('data-theme');
+  }
+})();
+
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Mobile Menu Toggle
+  // Theme Toggle Button
+  const themeToggle = document.getElementById('themeToggle');
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = document.documentElement.getAttribute('data-theme');
+      if (currentTheme === 'dark') {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('maestro_theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('maestro_theme', 'dark');
+      }
+    });
+  }
+
+  // 2. Mobile Menu Toggle
   const mobileToggle = document.getElementById('mobileToggle');
   const navMenu = document.getElementById('navMenu');
 
@@ -23,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 2. Header shadow on scroll
+  // 3. Header shadow on scroll
   const siteHeader = document.querySelector('.site-header');
   window.addEventListener('scroll', () => {
     if (window.scrollY > 40) {
@@ -33,13 +59,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // 3. FAQ Accordion
+  // 4. FAQ Accordion
   const faqItems = document.querySelectorAll('.faq-item');
   faqItems.forEach(item => {
     const questionBtn = item.querySelector('.faq-question');
     questionBtn?.addEventListener('click', () => {
       const isActive = item.classList.contains('active');
-      // Close other items
       faqItems.forEach(i => i.classList.remove('active'));
       if (!isActive) {
         item.classList.add('active');
@@ -47,7 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 4. Galería con Filtros por Categoría
+  // 5. Galería con Filtros por Categoría
   const filterBtns = document.querySelectorAll('.gallery-btn');
   const galleryItems = document.querySelectorAll('.gallery-item');
 
@@ -77,7 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 5. Lightbox Modal
+  // 6. Lightbox Modal
   const modalOverlay = document.getElementById('imageModal');
   const modalImg = document.getElementById('modalImage');
   const modalTitle = document.getElementById('modalTitle');
@@ -115,7 +140,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 6. Cotizador Express Interactivo -> WhatsApp Generator
+  // 7. Cotizador Express Interactivo -> WhatsApp Generator
   const quoteForm = document.getElementById('interactiveQuoteForm');
   if (quoteForm) {
     const serviceCards = quoteForm.querySelectorAll('.service-radio-card');
@@ -127,7 +152,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const previewBox = document.getElementById('quotePreviewText');
     const sendBtn = document.getElementById('sendWhatsAppQuote');
 
-    // Selection of Service
     serviceCards.forEach(card => {
       card.addEventListener('click', () => {
         serviceCards.forEach(c => c.classList.remove('selected'));
@@ -164,7 +188,6 @@ document.addEventListener('DOMContentLoaded', () => {
       el?.addEventListener('change', updatePreview);
     });
 
-    // Initial update
     updatePreview();
 
     sendBtn?.addEventListener('click', (e) => {
