@@ -1,0 +1,9 @@
+# Reglas de redirección amigables en Cloudflare Pages
+/soldadura               /soldadura-y-estructuras.html       301
+/portones                /soldadura-y-estructuras.html       301
+/rejas                   /soldadura-y-estructuras.html       301
+/juegos                  /juegos-infantiles.html             301
+/repisas                 /muebleria-y-repisas.html           301
+/techos                  /techos-y-cobertizos.html           301
+/gasfiteria              /gasfiteria-y-reparaciones.html     301
+/poda                    /poda-y-agronomia.html              301
