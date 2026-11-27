@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://maestrofuncional.cl/sitemap.xml
+Sitemap: https://maestromultifuncional.cl/sitemap.xml

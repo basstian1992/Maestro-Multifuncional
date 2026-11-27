@@ -1,6 +1,6 @@
 /**
  * MAESTRO FUNCIONAL - IVÁN ALARCÓN ATENAS
- * maestrofuncional.cl - Script Principal e Interacciones
+ * maestromultifuncional.cl - Script Principal e Interacciones
  * Soporte Modo Claro (Predeterminado) & Modo Oscuro
  */
 
@@ -169,7 +169,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const det = clientDetails && clientDetails.value.trim() ? clientDetails.value.trim() : '[Descripción / Medidas]';
       const urg = clientUrgency && clientUrgency.value ? clientUrgency.value : 'Dentro de los próximos días';
 
-      const preview = `Hola Iván, te contacto desde maestrofuncional.cl para solicitar presupuesto:\n` +
+      const preview = `Hola Iván, te contacto desde maestromultifuncional.cl para solicitar presupuesto:\n` +
         `• Servicio: ${srv}\n` +
         `• Ubicación: ${loc}\n` +
         `• Cliente: ${nom}\n` +
